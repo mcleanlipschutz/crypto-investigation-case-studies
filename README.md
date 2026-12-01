@@ -10,9 +10,9 @@ This repository documents my independent research into major exchange thefts and
 
 ### [Binance October 2026 — Ethereum Fund-Flow Investigation](binance-2026-developing/README.md)
 
-My Binance research examines selected Ethereum fund movements, EIP-7702 authorization metadata, token identity, and asset-freeze reporting. The published trace covers **six movements across four transactions**, cross-checked against Etherscan and Blockscout. It includes an Excel tracing workbook, a visual fund-flow diagram, wallet and transaction registers, preserved evidence, and an offline verification script.
+My Binance research examines selected Ethereum fund movements, EIP-7702 authorization metadata, token identity, and asset-freeze reporting. The initial trace covers **six movements across four transactions**, cross-checked against Etherscan and Blockscout. It includes an Excel tracing workbook, a visual fund-flow diagram, wallet and transaction registers, preserved evidence, and an offline verification script.
 
-The findings distinguish internal ETH transfers from transaction-envelope values, token senders from transaction targets, and initial receipts from onward movement. Freeze verification and additional asset branches remain documented follow-up priorities.
+The findings distinguish internal ETH transfers from transaction-envelope values, token senders from transaction targets, and initial receipts from onward movement. I also traced **60 million USDT** from the primary receiver through an intermediary to an Aave borrower, identified the two ETH payouts, and checked the borrower-specific Tether blocklist event and subsequent liquidation. The [Aave collateral and loan-proceeds trace](binance-2026-developing/aave/README.md) includes a downloadable map and a ledger covering 24 distinct transactions.
 
 ### [USDT Approval Phishing 2026 — Ethereum Transaction Investigation](usdt-approval-phishing-2026/README.md)
 

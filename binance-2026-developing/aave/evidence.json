@@ -1,0 +1,352 @@
+{
+  "network": "Ethereum mainnet",
+  "chain_id": 1,
+  "borrower": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+  "scope": "Selected Ethereum receipt logs and native call traces for the Aave position, with a dated token balance snapshot.",
+  "units": {
+    "USDT": 6,
+    "aEthUSDT": 6,
+    "WETH": 18,
+    "ETH": 18,
+    "variableDebtEthWETH": 18
+  },
+  "units_note": "Values give token decimals. Raw data and topics are hex-encoded. Log indices use decimal, zero-based block-wide indices. Native call values are in wei.",
+  "contracts": {
+    "pool": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+    "USDT": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+    "aEthUSDT": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+    "WETH": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "aEthWETH": "0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8",
+    "variableDebtEthWETH": "0xea51d7853eefb32b6ee06b1c12e6dcca88be0ffe",
+    "wrapped_token_gateway": "0xd01607c3c5ecaba394d8be377a08590149325722",
+    "liquidator": "0xeef1b06e23a39f05b6b34ff1052d7a6ca3a00005"
+  },
+  "address_registry": "https://github.com/aave-dao/aave-address-book/blob/main/src/AaveV3Ethereum.sol",
+  "transactions": [
+    {
+      "event": "Supply",
+      "timestamp_utc": "2026-10-29T20:57:59Z",
+      "block": 26300936,
+      "block_hash": "0x049286dbb48297cb9fdf5bd10cb96004e7fe864b13940949e58dcd382f5804c5",
+      "transaction_hash": "0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb",
+      "transaction_from": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "transaction_to": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0x420e74015336a44f3056c00bf5a1313889a7f6ed30a053ad59832d4a4a1f14eb",
+      "decoded": {
+        "underlying_supplied_USDT": "10000000.000000"
+      },
+      "selected_logs": [
+        {
+          "event": "USDT Transfer",
+          "log_index": 203,
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x00000000000000000000000023878914efe38d27c4d67ab83ed1b93a74d4086a"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000009184e72a000"
+        },
+        {
+          "event": "aEthUSDT Transfer",
+          "log_index": 204,
+          "address": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000000000009184e729fff"
+        },
+        {
+          "event": "Supply",
+          "log_index": 207,
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "topics": [
+            "0x2b627736bca15cd5381dcf80b0bf11fd197d01a037c52b927a881a10fb73ba61",
+            "0x000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a000000000000000000000000000000000000000000000000000009184e72a000"
+        }
+      ]
+    },
+    {
+      "event": "Borrow",
+      "timestamp_utc": "2026-10-29T20:59:11Z",
+      "block": 26300942,
+      "block_hash": "0xd3e06f2da0c44c0f1025ec7360643b64b30b2d2d764eb710fb1c83d61b413939",
+      "transaction_hash": "0x01b3406c2bcf1b9206c38dce48a9a98f9fb988438cc971f374ea5ed982e2d870",
+      "transaction_from": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "transaction_to": "0xd01607c3c5ecaba394d8be377a08590149325722",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0x01b3406c2bcf1b9206c38dce48a9a98f9fb988438cc971f374ea5ed982e2d870",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0x01b3406c2bcf1b9206c38dce48a9a98f9fb988438cc971f374ea5ed982e2d870",
+      "decoded": {
+        "principal_WETH": "3271.426165557510562375",
+        "gateway_payout_ETH": "3271.426165557510562375"
+      },
+      "selected_logs": [
+        {
+          "event": "WETH Transfer",
+          "log_index": 332,
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000004d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8",
+            "0x000000000000000000000000d01607c3c5ecaba394d8be377a08590149325722"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000b158287cd0dda86247"
+        },
+        {
+          "event": "Borrow",
+          "log_index": 333,
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "topics": [
+            "0xb3d084820fb1a9decffb176436bd02558d15fac9b0ddfed8c465bc7359d7dce0",
+            "0x000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x000000000000000000000000d01607c3c5ecaba394d8be377a085901493257220000000000000000000000000000000000000000000000b158287cd0dda862470000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000102166ac4efa3d5d4a9bc6"
+        },
+        {
+          "event": "WETH Withdrawal",
+          "log_index": 334,
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "topics": [
+            "0x7fcf532c15f0a6db0bd6d0e038bea71d30d808c7d98cb3bf7268a95bf5081b65",
+            "0x000000000000000000000000d01607c3c5ecaba394d8be377a08590149325722"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000b158287cd0dda86247"
+        }
+      ],
+      "native_payout_call": {
+        "type": "call",
+        "from": "0xd01607c3c5ecaba394d8be377a08590149325722",
+        "to": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+        "traceId": "32",
+        "isError": "0",
+        "value_wei": "3271426165557510562375",
+        "source_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=account&action=txlistinternal&address=0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a&startblock=26300942&endblock=26300942&sort=asc"
+      }
+    },
+    {
+      "event": "Supply",
+      "timestamp_utc": "2026-10-29T21:00:11Z",
+      "block": 26300947,
+      "block_hash": "0x4a1d90a864cc347cb0f414dab13770b19cf54ce05f699f1509ca9fc49a0d4363",
+      "transaction_hash": "0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6",
+      "transaction_from": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "transaction_to": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0x65bd82f19985a569ef87b3926dd5f2247ba7bd06640141060f1b2d9ddedec3f6",
+      "decoded": {
+        "underlying_supplied_USDT": "50000000.000000"
+      },
+      "selected_logs": [
+        {
+          "event": "USDT Transfer",
+          "log_index": 333,
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x00000000000000000000000023878914efe38d27c4d67ab83ed1b93a74d4086a"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000002d79883d2000"
+        },
+        {
+          "event": "aEthUSDT Transfer",
+          "log_index": 334,
+          "address": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000000000000000000000000000000000000000000000",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000000000002d798857a4a6"
+        },
+        {
+          "event": "Supply",
+          "log_index": 336,
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "topics": [
+            "0x2b627736bca15cd5381dcf80b0bf11fd197d01a037c52b927a881a10fb73ba61",
+            "0x000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a00000000000000000000000000000000000000000000000000002d79883d2000"
+        }
+      ]
+    },
+    {
+      "event": "Borrow",
+      "timestamp_utc": "2026-10-29T21:00:59Z",
+      "block": 26300951,
+      "block_hash": "0xea7d2503d17114b193b3858e52517098da91e0db4fce631dbdcec43a3aafecba",
+      "transaction_hash": "0xa85ad4807b33ad63ba2b2ffbac63d913285eefe44d7e56495a4856e6374d9d5f",
+      "transaction_from": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+      "transaction_to": "0xd01607c3c5ecaba394d8be377a08590149325722",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0xa85ad4807b33ad63ba2b2ffbac63d913285eefe44d7e56495a4856e6374d9d5f",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0xa85ad4807b33ad63ba2b2ffbac63d913285eefe44d7e56495a4856e6374d9d5f",
+      "decoded": {
+        "principal_WETH": "16490.986805666272665132",
+        "gateway_payout_ETH": "16490.986805666272665132"
+      },
+      "selected_logs": [
+        {
+          "event": "WETH Transfer",
+          "log_index": 333,
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x0000000000000000000000004d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8",
+            "0x000000000000000000000000d01607c3c5ecaba394d8be377a08590149325722"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000037dfa6a66c2bfee5e2c"
+        },
+        {
+          "event": "Borrow",
+          "log_index": 334,
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "topics": [
+            "0xb3d084820fb1a9decffb176436bd02558d15fac9b0ddfed8c465bc7359d7dce0",
+            "0x000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+            "0x0000000000000000000000000000000000000000000000000000000000000000"
+          ],
+          "data": "0x000000000000000000000000d01607c3c5ecaba394d8be377a0859014932572200000000000000000000000000000000000000000000037dfa6a66c2bfee5e2c0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000104a3c92f79f70c0a53c2c"
+        },
+        {
+          "event": "WETH Withdrawal",
+          "log_index": 335,
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "topics": [
+            "0x7fcf532c15f0a6db0bd6d0e038bea71d30d808c7d98cb3bf7268a95bf5081b65",
+            "0x000000000000000000000000d01607c3c5ecaba394d8be377a08590149325722"
+          ],
+          "data": "0x00000000000000000000000000000000000000000000037dfa6a66c2bfee5e2c"
+        }
+      ],
+      "native_payout_call": {
+        "type": "call",
+        "from": "0xd01607c3c5ecaba394d8be377a08590149325722",
+        "to": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+        "traceId": "32",
+        "isError": "0",
+        "value_wei": "16490986805666272665132",
+        "source_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=account&action=txlistinternal&address=0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a&startblock=26300951&endblock=26300951&sort=asc"
+      }
+    },
+    {
+      "event": "AddedBlackList",
+      "timestamp_utc": "2026-10-29T21:02:47Z",
+      "block": 26300960,
+      "block_hash": "0x43b0d4141bd00df42a242989a72bb6c32b6423a12c3b3624a44814833a1103d2",
+      "transaction_hash": "0xe48d47c64d9aebbdc2eb17161edbb430841490ee05141d902c3d11032b5dcff4",
+      "transaction_from": "0x61d5a4d5bd270e59e9320243e574288e2a199fed",
+      "transaction_to": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0xe48d47c64d9aebbdc2eb17161edbb430841490ee05141d902c3d11032b5dcff4",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0xe48d47c64d9aebbdc2eb17161edbb430841490ee05141d902c3d11032b5dcff4",
+      "decoded": {
+        "blocked_address": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a"
+      },
+      "selected_logs": [
+        {
+          "event": "AddedBlackList",
+          "log_index": 474,
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "topics": [
+            "0x42e160154868087d6bfdc0ca23d96a1c1cfa32f1b72ba9ba27b69b98a0d819dc"
+          ],
+          "data": "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a"
+        }
+      ]
+    },
+    {
+      "event": "LiquidationCall",
+      "timestamp_utc": "2026-11-04T14:49:23Z",
+      "block": 26342152,
+      "block_hash": "0x70f3ac976d30812b973443766d1192947fbe651e1d735d66be21883ecb9f0aa5",
+      "transaction_hash": "0xf5ff0c7106886a61fddb7a03ab7da7b3ae50cd4ba62e1f418b7a07f98434a3eb",
+      "transaction_from": "0xe476367785bc9dcec25d415201e191d22f75f286",
+      "transaction_to": "0xeef1b06e23a39f05b6b34ff1052d7a6ca3a00005",
+      "receipt_status": 1,
+      "explorer_url": "https://etherscan.io/tx/0xf5ff0c7106886a61fddb7a03ab7da7b3ae50cd4ba62e1f418b7a07f98434a3eb",
+      "receipt_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getTransactionReceipt&txhash=0xf5ff0c7106886a61fddb7a03ab7da7b3ae50cd4ba62e1f418b7a07f98434a3eb",
+      "decoded": {
+        "debt_covered_WETH": "9884.415121155879337984",
+        "collateral_paid_USDT": "24378310.555641"
+      },
+      "selected_logs": [
+        {
+          "event": "USDT Transfer",
+          "log_index": 112,
+          "address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x00000000000000000000000023878914efe38d27c4d67ab83ed1b93a74d4086a",
+            "0x000000000000000000000000eef1b06e23a39f05b6b34ff1052d7a6ca3a00005"
+          ],
+          "data": "0x0000000000000000000000000000000000000000000000000000162c048a77f9"
+        },
+        {
+          "event": "WETH Transfer",
+          "log_index": 117,
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "topics": [
+            "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef",
+            "0x000000000000000000000000eef1b06e23a39f05b6b34ff1052d7a6ca3a00005",
+            "0x0000000000000000000000004d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000217d5d0ced0c3e00000"
+        },
+        {
+          "event": "LiquidationCall",
+          "log_index": 118,
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "topics": [
+            "0xe413a321e8681d831f4dbccbca790d2952b56f977908e45be37335533e005286",
+            "0x000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec7",
+            "0x000000000000000000000000c02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+            "0x0000000000000000000000008d53903625b8e839b9df4bd28b0efb1cd6b8639a"
+          ],
+          "data": "0x000000000000000000000000000000000000000000000217d5d0ced0c3e000000000000000000000000000000000000000000000000000000000162c048a77f9000000000000000000000000eef1b06e23a39f05b6b34ff1052d7a6ca3a000050000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "historical_position": {
+    "address": "0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a",
+    "block": 26531541,
+    "block_hash": "0x77de84f242c1ccce9281c5107b963b7e0b1892051c9c0aee90afbf7ff68ebd7e",
+    "timestamp_utc": "2026-11-30T23:59:59Z",
+    "block_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=proxy&action=eth_getBlockByNumber&tag=0x194d6d5&boolean=false",
+    "balances": [
+      {
+        "token": "aEthUSDT",
+        "contract": "0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+        "decimals": 6,
+        "raw_balance": "35656789410348",
+        "balance": "35656789.410348",
+        "source_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=account&action=tokenbalancehistory&contractaddress=0x23878914efe38d27c4d67ab83ed1b93a74d4086a&address=0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a&blockno=26531541"
+      },
+      {
+        "token": "variableDebtEthWETH",
+        "contract": "0xea51d7853eefb32b6ee06b1c12e6dcca88be0ffe",
+        "decimals": 18,
+        "raw_balance": "9898694936195649771037",
+        "balance": "9898.694936195649771037",
+        "source_url": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=account&action=tokenbalancehistory&contractaddress=0xea51d7853eefb32b6ee06b1c12e6dcca88be0ffe&address=0x8d53903625b8e839b9df4bd28b0efb1cd6b8639a&blockno=26531541"
+      }
+    ]
+  }
+}

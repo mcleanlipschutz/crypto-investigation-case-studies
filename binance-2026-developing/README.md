@@ -6,7 +6,11 @@
 
 My Binance investigation examines selected Ethereum fund movements, contract execution, EIP-7702 authorization metadata, and reported asset freezes. The published analysis includes a transaction ledger, wallet register, visual trace, preserved evidence, and verification code. I separate corroborated fund movements from externally reported attribution and freeze amounts, and record unresolved branches as follow-up priorities.
 
-The published trace documents **six selected movements across four transactions**, checked against Blockscout and Etherscan, plus Blockscout metadata for one EIP-7702 authorization transaction. Raw log fields, an execution trace, factual explorer extracts, retrieval times, and hashes are preserved in [the evidence snapshot](evidence/snapshot.json). Snapshot retrieval timestamps are UTC; all incident times below are October 29 UTC.
+The initial trace documents **six selected movements across four transactions**, checked against Blockscout and Etherscan, plus Blockscout metadata for one EIP-7702 authorization transaction. Raw log fields, an execution trace, factual explorer extracts, retrieval times, and hashes are preserved in [the evidence snapshot](evidence/snapshot.json). Snapshot retrieval timestamps are UTC; all incident times below are October 29 UTC.
+
+## Aave collateral and loan proceeds
+
+I followed the USDT received in E02 through the funding relay to the Aave borrower. Two deposits supplied **60,000,000 USDT** as collateral. Two loans paid **19,762.412971223783227507 ETH** to the borrower. The branch records the borrower-specific Tether blocklist, the later liquidation, and seven outgoing transfers from a wallet that held funds from multiple sources. [Aave findings and contract register](aave/README.md) · [Trace map](aave/Binance_Aave_Trace.pdf) · [Transaction ledger](aave/Binance_Aave_Transactions.csv)
 
 ## Selected fund movements
 
@@ -35,7 +39,7 @@ The diagram presents the selected fund movements with rounded labels. Full addre
 
 **Token identity requires the contract address.** USDT, USDC, and RLUSD are checked against issuer documentation listed in [sources.md](sources.md). The sweep's Blockscout transaction summary is truncated. Both log pages were obtained, but this first ledger intentionally includes only ETH, USDT, and RLUSD from that sweep. Other tokens remain follow-up work.
 
-**Reported freezes remain verification leads.** The supplied screenshot reports about 971 million USDT and 823 million USDC frozen. Reuters subsequently reported a Binance-stated aggregate of $2.54 billion frozen. These figures differ in scope and time and must not be summed. No freeze receipts or historical frozen balances have been validated in this package. A freeze is not a transfer to an issuer and is not proof of restitution. [Reporting source](https://www.reuters.com/legal/transactional/tether-circle-freeze-238-billion-after-binance-reports-security-incident-2026-10-29/)
+**Reported freezes remain verification leads.** The supplied screenshot reports about 971 million USDT and 823 million USDC frozen. Reuters subsequently reported a Binance-stated aggregate of $2.54 billion frozen. These figures differ in scope and time and must not be summed. The [Aave borrower blocklist transaction](https://etherscan.io/tx/0xe48d47c64d9aebbdc2eb17161edbb430841490ee05141d902c3d11032b5dcff4) establishes when Tether blocked one address. The reported aggregate freeze amounts remain unverified in this case study. A freeze is not a transfer to an issuer and is not proof of restitution. [Reporting source](https://www.reuters.com/legal/transactional/tether-circle-freeze-238-billion-after-binance-reports-security-incident-2026-10-29/)
 
 ## Files and next steps
 
@@ -52,6 +56,6 @@ Run from the repository root:
 python3 binance-2026-developing/verify_trace.py
 ```
 
-My follow-up priorities are to verify issuer freeze transactions and balances at those blocks, trace the ETH onward receiver, complete the other token and chain branches, and verify the operator's reported Tornado Cash funding. Mixer exposure, deposit-to-withdrawal continuity, and actor attribution require separate evidence.
+My follow-up priorities are to verify the remaining issuer freeze transactions and balances at those blocks, trace the ETH onward receiver, complete the other token and chain branches, and verify the operator's reported Tornado Cash funding. Mixer exposure, deposit-to-withdrawal continuity, and actor attribution require separate evidence.
 
 [Back to portfolio](../README.md)
