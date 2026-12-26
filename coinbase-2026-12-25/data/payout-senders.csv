@@ -1,0 +1,18 @@
+network,address,attribution,basis,events,usdc,cbbtc,source
+Arbitrum,0x05e3a758fdd29d28435019ac453297ea37b61b62,Coinbase Exchange: Hot Wallet / Coinbase 27,public explorer label,2,7710.020000,0,https://arbitrum.blockscout.com/api/v2/addresses/0x96c01964afec33c8389eca65c4323a439030d5df/token-transfers
+Arbitrum,0x368dcdc2f598c0cbb00536e166f46b5e0c561511,Coinbase: Hot Wallet,public entity label,1,3805.886000,0,https://arkm.com/explorer/address/0x368dcdc2f598c0cbb00536e166f46b5e0c561511
+Arbitrum,0x36b5c208fb86d802af97573fe9c8c7590da55f93,Coinbase 88,public explorer label,3,7755.893000,0,https://arbitrum.blockscout.com/api/v2/addresses/0x25ee9d0794c30af09df44b43874dda4034f32869/token-transfers
+Arbitrum,0x3dd1d15b3c78d6acfd75a254e857cbe5b9ff0af2,Coinbase 24,public explorer label,5,3916.736000,13.53900000,https://arbitrum.blockscout.com/api/v2/addresses/0x25ee9d0794c30af09df44b43874dda4034f32869/token-transfers
+Arbitrum,0x563537412ad5d49faa7fa442b9193b8238d98c3c,Coinbase 46,public explorer label,7,2704373.257000,0,https://arbitrum.blockscout.com/api/v2/addresses/0x25ee9d0794c30af09df44b43874dda4034f32869/token-transfers
+Arbitrum,0x69b90c1d460f9e263a43272564892c00eb040962,Coinbase 90,public explorer label,1,38.058000,0,https://arbitrum.blockscout.com/api/v2/addresses/0xf540b5bc71de65613946cf6cad4493a817f53872/token-transfers
+Arbitrum,0xa656f7d2a93a6f5878aa768f24eb38ec8c827fe2,Coinbase 26,public explorer label,1,38.176000,0,https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342?a=0xa656f7d2a93a6f5878aa768f24eb38ec8c827fe2
+Arbitrum,0xbde5bdb3a09056c5431af07957dc3d793fa01fba,Coinbase 87,public explorer label,2,3971.292000,0,https://arbitrum.blockscout.com/api/v2/addresses/0xc7b78042140ef25465f178c335e7ae231b0bd314/token-transfers
+Arbitrum,0xff16739c86855937e14facd309f98a44285b5ca0,Coinbase 91,public explorer label,1,38.776000,0,https://arbitrum.blockscout.com/api/v2/addresses/0xb690fe5877d7542eb37a5dbfd81af750835cf2a4/token-transfers
+Base,0x1985ea6e9c68e1c272d8209f3b478ac2fdb25c87,Coinbase Exchange: Hot Wallet / Coinbase 41,public explorer label,3,0,13.68900000,https://base.blockscout.com/api/v2/addresses/0x82a04d90ee15b499e8f8cd78cfe34db372e2062f/token-transfers
+Base,0x4b5c71082d027d16d2a146465d66f9eec11634f6,Coinbase,public entity label,19,3108096.927000,0,https://arkm.com/explorer/address/0x4b5c71082d027d16d2a146465d66f9eec11634f6
+Base,0xbf2f1213f47e76f1c1d9b7a536f2cb8b347d59b4,Coinbase-associated candidate,inferred: common deployer and payout activity,13,1191593.155000,0,https://basescan.org/tx/0xbecfbe92f918d26762937d60c2c24f86a8115e1e6d16b12cd9532fed44b4c854
+Ethereum,0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43,Coinbase 10,public explorer label,219,72805696.399000,88.29300000,https://etherscan.io/address/0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43
+Optimism,0x5122e9aa635c13afd2fc31de3953e0896bac7ab4,Coinbase 39,public explorer label,1,39.526000,0,https://optimism.blockscout.com/api/v2/addresses/0x2d750cb8124a378dccd06f7cebda5b347fe7dd1c/token-transfers
+Optimism,0xc8373edfad6d5c5f600b6b2507f78431c5271ff5,Coinbase Exchange: Deposit Address / Coinbase 11,public explorer label,1,39.391000,0,https://optimism.blockscout.com/api/v2/addresses/0xd69a0faed35b9ab77ba15f41b085db9525010d58/token-transfers
+Optimism,0xd839c179a4606f46abd7a757f7bb77d7593ae249,Coinbase 40,public explorer label,2,7892.690000,0,https://optimism.blockscout.com/api/v2/addresses/0xd69a0faed35b9ab77ba15f41b085db9525010d58/token-transfers
+Optimism,0xf491d040110384dbcf7f241ffe2a546513fd873d,Coinbase 18,public explorer label,7,1932887.111000,0,https://optimism.blockscout.com/api/v2/addresses/0xd429827031229b4e251b0bcc30283debe932091b/token-transfers

@@ -8,6 +8,10 @@ This repository documents my independent research into major exchange thefts and
 
 ## Investigative Research
 
+### [Coinbase December 2026 — Four-Chain Withdrawal Investigation](coinbase-2026-12-25/README.md)
+
+I reconstructed **288 USDC and cbBTC payments in 101 transactions** and followed 44 payout wallets to 44 Ethereum holding addresses. The case documents 48 cross-chain routes, two additional DEX swaps, and how earlier wallet balances affected the amount attributable to individual transfers. The public records establish the gross withdrawals. Coinbase has not disclosed its corporate loss figure. [Withdrawal register](coinbase-2026-12-25/data/withdrawals.csv) · [Holding transfers](coinbase-2026-12-25/data/holding-transfers.csv)
+
 ### [Binance October 2026 — Ethereum Fund-Flow Investigation](binance-2026-developing/README.md)
 
 My Binance research examines selected Ethereum fund movements, EIP-7702 authorization metadata, token identity, and asset-freeze reporting. The initial trace covers **six movements across four transactions**, cross-checked against Etherscan and Blockscout. It includes an Excel tracing workbook, a visual fund-flow diagram, wallet and transaction registers, preserved evidence, and an offline verification script.
@@ -57,7 +61,7 @@ My findings retain their source, observation date, and verification scope. A tra
 
 ## Published Materials
 
-The case folders contain research narratives, source registers, transaction records, and analytical notes. The DMM, USDT, and Binance cases also include preserved evidence and executable verification scripts. The Binance case includes an editable workbook and graph exports.
+The case folders contain research narratives, source registers, transaction records, and analytical notes. The Coinbase, DMM, USDT, and Binance cases also include preserved evidence and executable verification scripts. The Binance case includes an editable workbook and graph exports.
 
 This public research uses blockchain records, government releases, incident reporting, and published technical analysis. Confidential law-enforcement records, victim identifiers, and non-public account information are excluded. Completed analytical findings and recommended investigative actions are identified separately throughout the case records.
 
